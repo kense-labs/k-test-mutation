@@ -1,6 +1,6 @@
 # k-test-mutation
 
-K0860 · 变异测试调度 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0860 · 变异测试调度 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 变异测试调度与门禁判定器，统计击杀、存活与超时变异体，严格不将超时视为击杀，并按最低击杀率门禁给出通过结论。
 
@@ -11,7 +11,7 @@ K0860 · 变异测试调度 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import test_mutation;`：
 
 ```sh
-k add kense-labs/k-test-mutation --version "^0.1.0"
+k add kense-labs/k-test-mutation --version "^0.1.1"
 k lock
 k audit
 ```
