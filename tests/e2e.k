@@ -9,5 +9,10 @@ fn main() {
     let fail = test_mutation::apply_mutant(7, 0, 3, 800);
     assert(!fail.ok && fail.rc == 2 && fail.score_permille == 700);
     assert(test_mutation::mutation_diagnostic(fail.rc) == "mutation_score_below_threshold");
+    assert(test_mutation::mutation_diagnostic(99) == "unknown_error");
+    let e1a = test_mutation::apply_mutant(-1, 0, 0, 800);
+    assert(!e1a.ok && e1a.rc == 1);
+    let e1b = test_mutation::apply_mutant(0, 0, 0, 800);
+    assert(!e1b.ok && e1b.rc == 1);
     print("E2E OK");
 }
