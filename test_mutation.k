@@ -1,7 +1,7 @@
 namespace test_mutation;
 
 import std;
-import .internal.core;
+import .internal.test_mutation_core;
 
 struct MutationVerdict {
     ok:             bool = false,
@@ -25,7 +25,7 @@ fn apply_mutant(killed: i64, survived: i64, timed_out: i64, min_permille: i64) -
     if total == 0 {
         return MutationVerdict { ok: false, rc: 1, .. };
     }
-    let score = core::kill_score(killed, total);
+    let score = test_mutation_core::kill_score(killed, total);
     if score < min_permille {
         return MutationVerdict { ok: false, rc: 2, total: total, score_permille: score };
     }

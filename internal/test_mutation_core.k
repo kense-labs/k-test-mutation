@@ -1,4 +1,4 @@
-namespace core;
+namespace test_mutation_core;
 
 import std;
 

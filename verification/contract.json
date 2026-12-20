@@ -2,7 +2,7 @@
   "scope": "变异测试调度与门禁判定器，统计击杀、存活与超时变异体，严格不将超时视为击杀，并按最低击杀率门禁给出通过结论。",
   "domain": "击杀数、存活数、超时数与千分比门禁共 48 组变异门禁校验。",
   "mutant": [
-    "    let score = core::kill_score(killed, total);",
-    "    let score = core::kill_score(killed + timed_out, total);"
+    "    let score = test_mutation_core::kill_score(killed, total);",
+    "    let score = test_mutation_core::kill_score(killed + timed_out, total);"
   ]
 }
