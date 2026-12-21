@@ -10,14 +10,14 @@ struct MutationVerdict {
     score_permille: i64  = 0,
 }
 
-fn mutation_diagnostic(rc: i64) -> const u8[:] {
+inline fn mutation_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_mutation_counts"; }
     if rc == 2 { return "mutation_score_below_threshold"; }
     return "unknown_error";
 }
 
-fn apply_mutant(killed: i64, survived: i64, timed_out: i64, min_permille: i64) -> MutationVerdict {
+inline fn apply_mutant(killed: i64, survived: i64, timed_out: i64, min_permille: i64) -> MutationVerdict {
     if killed < 0 || survived < 0 || timed_out < 0 || min_permille < 0 || min_permille > 1000 {
         return MutationVerdict { ok: false, rc: 1, .. };
     }
